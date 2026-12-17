@@ -5,6 +5,7 @@ body {
     flex-direction: column;
     margin: 0;
     min-height: 100vh;
+    font-family:Roboto
 }
 
 .header {
@@ -13,7 +14,6 @@ body {
     background-color: #1F2937;
     padding: 10px 50px;
     align-items: center;
-    font-family:Roboto
 }
 
 .logo{
@@ -28,7 +28,64 @@ body {
     gap: 15px;
 }
 
+.hero {
+    display: flex;
+    padding: 10px 50px 50px;
+    align-items: stretch;
+    gap: 10px;
+    background-color: #1F2937;
+}
+.hero .left h1{
+    font-size: 48px;
+    color: #F9FAF8;
+    margin: 10px 10px 10px 0;
+}
+
+.hero .left p{
+    margin:0;
+    font-size: 18px;
+    color: #E5E7EB;
+    margin: 10px 10px 10px 0
+}
+
+.hero .left{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+
+.hero .left button{
+    cursor: pointer;
+    background-color: #3882F6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+.hero img{
+    flex: 1;
+    width: 0;
+    object-fit: cover;
+}
+
 a {
     text-decoration: none;
     color: gray;
+}
+
+.info { 
+    padding: 10px 150px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cards{
+    flex: 1;
+    display: flex;
+    gap: 16px;
 }
