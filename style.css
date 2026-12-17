@@ -67,9 +67,8 @@ body {
 }
 
 .hero img{
-    flex: 1;
-    width: 0;
-    object-fit: cover;
+    width: 510px;
+    height: auto;
 }
 
 a {
@@ -89,3 +88,12 @@ a {
     display: flex;
     gap: 16px;
 }
+
+.info .cards .card img{
+    flex:1;
+    width: 170px;
+    height: auto; 
+    border: 4px solid #3882F6;
+    border-radius: 16px;
+}
+
